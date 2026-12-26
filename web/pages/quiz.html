@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tassnim Tahri | AI &amp; Computer Vision Quiz</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/quiz.js" defer></script>
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">TT</span><span>Tassnim Tahri</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../pages/academic.html">Academic</a>
+        <a href="../pages/skills.html">Skills</a>
+        <a href="../pages/projects.html">Projects</a>
+        <a href="../pages/events.html">Events</a>
+        <a href="../pages/courses.html">Courses</a>
+        <a href="../pages/passions.html">Passions</a>
+        <a class="active" href="../pages/quiz.html">Quiz</a>
+        <a href="../pages/contact.html">Contact</a>
+        <a href="../pages/iit.html">IIT</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Test your knowledge</p>
+        <h1>AI &amp; computer vision quiz</h1>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container quiz-layout">
+        <form id="quiz-form" class="quiz-form">
+          <div id="quiz-result" class="quiz-result" aria-live="polite" hidden></div>
+          <p>Select one answer for radio questions. For checkbox questions, select all answers that apply. Complete all questions before submitting.</p>
+
+          <section aria-labelledby="part-one-title">
+            <h2 id="part-one-title">Part 1 — AI and Computer Vision Fundamentals</h2>
+            <fieldset>
+              <legend>1. A computer vision model detects 100 objects as belonging to a particular class. After verification, 92 of these detections are correct. Which metric does this result primarily describe?</legend>
+              <label><input type="radio" name="q1" value="A" required> A. Recall</label>
+              <label><input type="radio" name="q1" value="B"> B. Precision</label>
+              <label><input type="radio" name="q1" value="C"> C. Accuracy</label>
+              <label><input type="radio" name="q1" value="D"> D. IoU</label>
+            </fieldset>
+            <fieldset>
+              <legend>2. Which statements correctly describe the difference between traditional object detection models and Vision-Language Models (VLMs)? Select all that apply.</legend>
+              <label><input type="checkbox" name="q2" value="A"> A. Object detection models identify objects and locate them in images.</label>
+              <label><input type="checkbox" name="q2" value="B"> B. VLMs can connect visual information with natural-language descriptions.</label>
+              <label><input type="checkbox" name="q2" value="C"> C. Every VLM is necessarily trained to produce bounding boxes.</label>
+              <label><input type="checkbox" name="q2" value="D"> D. VLMs can support tasks such as image captioning and visual question answering.</label>
+              <label><input type="checkbox" name="q2" value="E"> E. Object detection models always understand the semantic meaning of an entire scene.</label>
+            </fieldset>
+            <fieldset>
+              <legend>3. Why might a system combine YOLO with a VLM instead of relying on YOLO alone?</legend>
+              <label><input type="radio" name="q3" value="A" required> A. YOLO cannot process images.</label>
+              <label><input type="radio" name="q3" value="B"> B. A VLM replaces the need for all computer vision algorithms.</label>
+              <label><input type="radio" name="q3" value="C"> C. YOLO provides object-level detections, while a VLM can provide richer visual interpretation.</label>
+              <label><input type="radio" name="q3" value="D"> D. VLMs are always faster than object detection models.</label>
+            </fieldset>
+            <fieldset>
+              <legend>4. Which factors can influence the performance and generalization of a deep learning model? Select all that apply.</legend>
+              <label><input type="checkbox" name="q4" value="A"> A. Dataset diversity</label>
+              <label><input type="checkbox" name="q4" value="B"> B. Quality of annotations</label>
+              <label><input type="checkbox" name="q4" value="C"> C. Training data distribution</label>
+              <label><input type="checkbox" name="q4" value="D"> D. Model architecture and hyperparameters</label>
+              <label><input type="checkbox" name="q4" value="E"> E. The color of the user interface</label>
+            </fieldset>
+            <fieldset>
+              <legend>5. A model performs extremely well on its training dataset but performs poorly on unseen images. What is the most likely explanation?</legend>
+              <label><input type="radio" name="q5" value="A" required> A. Underfitting</label>
+              <label><input type="radio" name="q5" value="B"> B. Overfitting</label>
+              <label><input type="radio" name="q5" value="C"> C. Data normalization</label>
+              <label><input type="radio" name="q5" value="D"> D. Transfer learning</label>
+            </fieldset>
+          </section>
+
+          <section aria-labelledby="part-two-title">
+            <h2 id="part-two-title">Part 2 — YOLO and Object Detection</h2>
+            <fieldset>
+              <legend>6. Which of the following are typical outputs or capabilities of an object detection model such as YOLO? Select all that apply.</legend>
+              <label><input type="checkbox" name="q6" value="A"> A. Bounding-box coordinates</label>
+              <label><input type="checkbox" name="q6" value="B"> B. Predicted class labels</label>
+              <label><input type="checkbox" name="q6" value="C"> C. Confidence scores</label>
+              <label><input type="checkbox" name="q6" value="D"> D. A complete natural-language explanation of the scene</label>
+              <label><input type="checkbox" name="q6" value="E"> E. Object localization</label>
+            </fieldset>
+            <fieldset>
+              <legend>7. What does Intersection over Union (IoU) measure in object detection?</legend>
+              <label><input type="radio" name="q7" value="A" required> A. The number of objects detected in an image.</label>
+              <label><input type="radio" name="q7" value="B"> B. The overlap between a predicted bounding box and the ground-truth bounding box.</label>
+              <label><input type="radio" name="q7" value="C"> C. The processing speed of the model.</label>
+              <label><input type="radio" name="q7" value="D"> D. The percentage of correctly classified images.</label>
+            </fieldset>
+            <fieldset>
+              <legend>8. A model has high precision but relatively low recall. Which interpretation is the most accurate?</legend>
+              <label><input type="radio" name="q8" value="A" required> A. It detects most actual objects but produces many false positives.</label>
+              <label><input type="radio" name="q8" value="B"> B. Most of its positive detections are correct, but it misses some actual objects.</label>
+              <label><input type="radio" name="q8" value="C"> C. It produces no false positives or false negatives.</label>
+              <label><input type="radio" name="q8" value="D"> D. It cannot distinguish between different classes.</label>
+            </fieldset>
+            <fieldset>
+              <legend>9. Which techniques or practices can help improve an object detection model? Select all that apply.</legend>
+              <label><input type="checkbox" name="q9" value="A"> A. Data augmentation</label>
+              <label><input type="checkbox" name="q9" value="B"> B. Improving dataset diversity</label>
+              <label><input type="checkbox" name="q9" value="C"> C. Improving annotation quality</label>
+              <label><input type="checkbox" name="q9" value="D"> D. Evaluating the model using unseen validation data</label>
+              <label><input type="checkbox" name="q9" value="E"> E. Training and evaluating exclusively on the same images</label>
+            </fieldset>
+            <fieldset>
+              <legend>10. What is the main purpose of mAP (mean Average Precision) in object detection?</legend>
+              <label><input type="radio" name="q10" value="A" required> A. To measure the average inference time.</label>
+              <label><input type="radio" name="q10" value="B"> B. To evaluate detection performance across classes and confidence thresholds.</label>
+              <label><input type="radio" name="q10" value="C"> C. To measure the size of the training dataset.</label>
+              <label><input type="radio" name="q10" value="D"> D. To determine the number of layers in a neural network.</label>
+            </fieldset>
+          </section>
+
+          <section aria-labelledby="part-three-title">
+            <h2 id="part-three-title">Part 3 — Vision-Language Models and Multimodal AI</h2>
+            <fieldset>
+              <legend>11. What distinguishes a Vision-Language Model from a model that processes images only?</legend>
+              <label><input type="radio" name="q11" value="A" required> A. It can process both visual information and language-related information.</label>
+              <label><input type="radio" name="q11" value="B"> B. It only works with numerical datasets.</label>
+              <label><input type="radio" name="q11" value="C"> C. It cannot generate textual outputs.</label>
+              <label><input type="radio" name="q11" value="D"> D. It is always a larger version of YOLO.</label>
+            </fieldset>
+            <fieldset>
+              <legend>12. Which tasks can a VLM potentially perform? Select all that apply.</legend>
+              <label><input type="checkbox" name="q12" value="A"> A. Image captioning</label>
+              <label><input type="checkbox" name="q12" value="B"> B. Visual question answering</label>
+              <label><input type="checkbox" name="q12" value="C"> C. Connecting image content with textual descriptions</label>
+              <label><input type="checkbox" name="q12" value="D"> D. Natural-language interpretation of visual scenes</label>
+              <label><input type="checkbox" name="q12" value="E"> E. Automatically guaranteeing that every generated answer is correct</label>
+            </fieldset>
+            <fieldset>
+              <legend>13. Suppose an object detection model identifies several objects and sends selected image crops to a VLM. What is the main advantage of this approach?</legend>
+              <label><input type="radio" name="q13" value="A" required> A. It eliminates the need for image processing.</label>
+              <label><input type="radio" name="q13" value="B"> B. It gives the VLM focused visual information to interpret alongside detection results.</label>
+              <label><input type="radio" name="q13" value="C"> C. It guarantees that the VLM will never hallucinate.</label>
+              <label><input type="radio" name="q13" value="D"> D. It converts the VLM into a classification-only model.</label>
+            </fieldset>
+            <fieldset>
+              <legend>14. Which are important considerations when integrating a VLM into an AI application? Select all that apply.</legend>
+              <label><input type="checkbox" name="q14" value="A"> A. Computational and memory requirements</label>
+              <label><input type="checkbox" name="q14" value="B"> B. Inference latency</label>
+              <label><input type="checkbox" name="q14" value="C"> C. Accuracy and reliability of generated descriptions</label>
+              <label><input type="checkbox" name="q14" value="D"> D. The quality and relevance of the visual input</label>
+              <label><input type="checkbox" name="q14" value="E"> E. Whether the model can be evaluated on representative examples</label>
+            </fieldset>
+            <fieldset>
+              <legend>15. An AI pipeline uses YOLO to detect objects, a VLM to interpret visual content, and an LLM to summarize results for users. Which statement best describes the roles of these models?</legend>
+              <label><input type="radio" name="q15" value="A" required> A. YOLO generates summaries, the VLM stores data, and the LLM detects objects.</label>
+              <label><input type="radio" name="q15" value="B"> B. YOLO detects and localizes objects, the VLM interprets visual information, and the LLM generates language-based responses.</label>
+              <label><input type="radio" name="q15" value="C"> C. All three models perform exactly the same task.</label>
+              <label><input type="radio" name="q15" value="D"> D. The LLM must process raw images before YOLO can run.</label>
+            </fieldset>
+          </section>
+          <div class="quiz-buttons">
+            <button class="button" type="submit">Submit answers</button>
+            <button class="button" onclick="refresh()">Retake Quiz</button>
+          </div>
+          <p><strong>Topics covered:</strong> Object detection, YOLO, VLMs, LLMs, multimodal AI, precision, recall, IoU, mAP, overfitting, data augmentation, model evaluation, and AI pipeline design.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span data-year></span> Tassnim Tahri</p>
+      <p>IIT - 2026-2027</p>
+    </div>
+  </footer>
+</body>
+</html>

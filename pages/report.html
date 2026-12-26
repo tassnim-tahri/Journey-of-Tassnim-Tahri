@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tassnim Tahri | Project Report</title>
+  <style>
+    :root { --ink:#102a43; --blue:#166fbd; --paper:#f7f9fc; }
+    * { box-sizing:border-box; }
+    body { max-width:210mm; margin:0 auto; padding:18mm; color:#243b53; font:11pt/1.55 Arial,sans-serif; }
+    h1,h2,h3 { color:var(--ink); }
+    h1 { margin:0 0 8mm; font-size:28pt; }
+    h2 { margin-top:8mm; border-bottom:1px solid #d9e2ec; padding-bottom:2mm; }
+    header { border-bottom:3px solid var(--blue); padding-bottom:5mm; }
+    .meta { display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin-top:5mm; }
+    .meta p { margin:0; }
+    .tree { background:var(--paper); border:1px solid #d9e2ec; padding:5mm; white-space:pre-wrap; font:9pt monospace; }
+    .screenshots { display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+    .screen { height:70mm; border:2px dashed #8fa5ba; display:grid; place-items:center; text-align:center; color:#627d98; background:#fff; }
+    .page-break { break-before:page; }
+    footer { margin-top:10mm; color:#627d98; font-size:9pt; }
+    @media print {
+      body { max-width:none; padding:12mm; }
+      .no-print { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Personal Website Project</h1>
+    <p>Web Programming 1 - Academic Year 2026-2027</p>
+  </header>
+  <section class="meta">
+    <p><strong>Student:</strong> Tassnim Tahri</p>
+    <p><strong>Class:</strong> 1st year CE</p>
+    <p><strong>Institution:</strong> IIT</p>
+    <p><strong>Teacher:</strong> Mohamed Karim Abdmouleh</p>
+  </section>
+
+  <section>
+    <h2>1. Project presentation</h2>
+    <p>This individual project is a responsive personal website presenting my academic profile, technical skills, projects, activities, interests, and testimonial about IIT. The project is built with HTML5, CSS3, and JavaScript and uses a shared stylesheet across all pages.</p>
+  </section>
+
+  <section>
+    <h2>2. Project tree structure</h2>
+    <div class="tree">    personal-website/
+    â”œâ”€â”€ index.html
+    â”œâ”€â”€ pages/
+    â”‚   â”œâ”€â”€ academic.html
+    â”‚   â”œâ”€â”€ skills.html
+    â”‚   â”œâ”€â”€ projects.html
+    â”‚   â”œâ”€â”€ events.html
+    â”‚   â”œâ”€â”€ courses.html
+    â”‚   â”œâ”€â”€ passions.html
+    â”‚   â”œâ”€â”€ quiz.html
+    â”‚   â”œâ”€â”€ contact.html
+    â”‚   â”œâ”€â”€ iit.html
+    â”‚   â””â”€â”€ report.html
+â”œâ”€â”€ css/
+â”‚   â””â”€â”€ style.css
+â”œâ”€â”€ js/
+â”‚   â”œâ”€â”€ main.js
+â”‚   â””â”€â”€ quiz.js
+â””â”€â”€ README.md</div>
+  </section>
+
+  <section class="page-break">
+    <h2>3. Main technologies</h2>
+    <h3>HTML5</h3>
+    <p>Semantic elements such as <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code>, <code>figure</code>, <code>address</code>, and <code>footer</code> organize the content.</p>
+    <h3>CSS3</h3>
+    <p>The shared stylesheet provides consistent colors, typography, responsive layouts, cards, tables, forms, navigation, and mobile breakpoints.</p>
+    <h3>JavaScript</h3>
+    <p>The shared script controls the responsive menu and footer year. The quiz script calculates the score and displays all twelve correct answers.</p>
+  </section>
+
+  <section>
+    <h2>4. Screenshots</h2>
+    <div class="screenshots">
+      <div class="screen">Insert screenshot of the home page</div>
+      <div class="screen">Insert screenshot of the quiz page</div>
+    </div>
+    <p><small>Open the website in a browser, take the screenshots, insert them here or replace this report with your printed PDF including screenshots.</small></p>
+  </section>
+
+  <footer>Personal Website Project - Tassnim Tahri - 2026-2027</footer>
+</body>
+</html>

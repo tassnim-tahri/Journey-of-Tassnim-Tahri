@@ -6,7 +6,10 @@ function sendEmail(event) {
     const email = formData.get('email');
     const subject = formData.get('subject');
     const message = formData.get('message');
-    
+     if(!name || !email || !subject || !message) {
+        alert("Please fill in all fields before submitting.");
+        return;
+    }   
 
     const params = {
         name: name,
